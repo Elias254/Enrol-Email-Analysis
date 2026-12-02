@@ -1,0 +1,4 @@
+variant,K,NPMI,NPMI (no overlapping pairs),Diversity,Quality,UMass,Bigram share
+single words,4,0.173 ± 0.000,0.173 ± 0.000,0.975 ± 0.000,0.169 ± 0.000,-2.597 ± 0.000,0.000 ± 0.000
+"single words, lemmatized (spaCy)",4,0.159 ± 0.000,0.159 ± 0.000,0.975 ± 0.000,0.155 ± 0.000,-2.362 ± 0.001,0.000 ± 0.000
+words + bigrams,5,0.190 ± 0.000,0.173 ± 0.000,0.980 ± 0.000,0.186 ± 0.000,-2.671 ± 0.000,0.100 ± 0.000

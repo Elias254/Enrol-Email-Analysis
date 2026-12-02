@@ -1,0 +1,19 @@
+{
+  "parsed": 500000,
+  "after_exact_dedup": 246857,
+  "near_duplicates_removed": 30529,
+  "final": 216328,
+  "boilerplate": {
+    "emails_changed": 105677,
+    "emails_with_disclaimer": 8691,
+    "emails_with_disclaimer_phrase": 532,
+    "emails_with_blackberry": 1285,
+    "emails_with_signature": 97635,
+    "emails_with_calendar": 3109
+  },
+  "split_counts": {
+    "train": 151317,
+    "val": 32524,
+    "test": 32487
+  }
+}
