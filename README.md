@@ -14,7 +14,7 @@ Every experiment runs on three nested random samples (200k, 400k and 500k emails
 so each result shows whether it depends on the amount of data or on chance.
 
 **Interactive reports** (Plotly; zoom and hover):
-[main results](https://Elias254.github.io/enron-email-analysis/reports/report_500k_seed42.html) ·
+[main results](https://github.com/Elias254/Enrol-Email-Analysis/blob/main/reports/report_500k_seed42.html) ·
 [all metrics across sizes and seeds](https://Elias254.github.io/enron-email-analysis/reports/summary_report.html) ·
 [seed stability](https://Elias254.github.io/enron-email-analysis/reports/seed_stability_report.html) ·
 [ablation](https://Elias254.github.io/enron-email-analysis/reports/ablation_report.html) ·
