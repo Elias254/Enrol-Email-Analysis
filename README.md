@@ -18,7 +18,7 @@ so each result shows whether it depends on the amount of data or on chance.
 [all metrics across sizes and seeds](https://github.com/Elias254/Enrol-Email-Analysis/blob/main/reports/summary_report.html) ·
 [seed stability](https://Elias254.github.io/enron-email-analysis/reports/seed_stability_report.html) ·
 [ablation](https://Elias254.github.io/enron-email-analysis/reports/ablation_report.html) ·
-[tokenizers](https://Elias254.github.io/enron-email-analysis/reports/tokenizer_report.html)
+[tokenizers](https://github.com/Elias254/Enrol-Email-Analysis/blob/main/reports/tokenizer_report.html)
 
 ---
 
